@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { valePor } from './prazo-especial.mjs';
+import { blocoVideo } from './videos.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.regula360.com.br';
@@ -204,7 +205,7 @@ for (const a of artigos) {
   <span class="rb-cat">${esc(a.categoria)}</span>
   <h1>${esc(a.titulo)}</h1>
   <div class="autor"><b>Ruddy Fuchs</b>, sócio da Regula360 · 15 anos como gerente geral e diretor de imóveis<br>${dataBR(a.data)} · ${a.minutos} min de leitura</div>
-  <div class="resumo"><b>Em 20 segundos</b>${esc(a.resumo)}</div>
+  ${blocoVideo(`blog-${a.slug}`)}<div class="resumo"><b>Em 20 segundos</b>${esc(a.resumo)}</div>
   ${c.join('\n  ')}
   <p class="partilha">Compartilhar: <a href="https://wa.me/?text=${encodeURIComponent(a.titulo + ' ' + url)}" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}" target="_blank" rel="noopener">LinkedIn</a></p>
 </article>
