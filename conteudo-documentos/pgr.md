@@ -2,13 +2,27 @@ codigo: 301
 slug: pgr-validade
 nome: PGR (Programa de Gerenciamento de Riscos)
 chamado: o PGR
-titulo: PGR: validade, quem precisa ter e quando revisar antes do prazo
-titulo_seo: Qual a validade do PGR e quando revisar
-descricao: O PGR vale {{validade_curta}} pela NR-01, mas precisa ser revisado antes se o trabalho mudar ou houver acidente. Veja quem precisa ter e calcule o vencimento.
-resumo: O PGR, Programa de Gerenciamento de Riscos, é o documento previsto na NR-01 que identifica os riscos do trabalho e define o que será feito para controlá-los. Ele é formado pelo inventário de riscos e pelo plano de ação. Quem tem empregados precisa dele, e a revisão acontece no prazo da norma ou antes, quando o trabalho muda ou ocorre um acidente.
+titulo: Validade do PGR: por quanto tempo vale e quando revisar antes
+titulo_seo: Validade do PGR: {{validade_curta}} (NR-01) e quando revisar
+descricao: O PGR vale {{validade_curta}}, ou até 3 em empresa com certificação em segurança do trabalho. Veja o que obriga a revisar antes e calcule o vencimento do seu.
+resumo: O PGR vale {{validade_curta}} pela NR-01, ou até 3 anos em organizações com certificação em gestão de segurança e saúde no trabalho. Precisa ser revisado antes quando o trabalho muda ou ocorre um acidente. O PGR, Programa de Gerenciamento de Riscos, é o documento previsto na NR-01 que identifica os riscos do trabalho e define o que será feito para controlá-los. Ele é formado pelo inventário de riscos e pelo plano de ação. Quem tem empregados precisa dele.
 chamada: Quer saber como estão os documentos do seu prédio? | O diagnóstico da Regula360 lista cada documento com a data de vencimento e o que está em risco. | /diagnostico-e-painel | Ver diagnóstico e painel
 relacionados: 051, 037, 325
+pergunta: O PGR vale por quanto tempo? | Pela NR-01, a avaliação de riscos é revista a cada 2 anos. Organizações com certificação em sistema de gestão de segurança e saúde no trabalho podem usar um prazo de até 3 anos.
+pergunta: O PGR vence antes dos 2 anos? | A revisão precisa ser antecipada quando mudam processos, ambientes ou a organização do trabalho, quando ocorre acidente ou doença do trabalho, quando se identificam falhas nas medidas de prevenção, depois de implantar medidas novas ou quando a lei muda.
 ---
+## Qual é a validade do PGR
+
+A referência usada aqui é de {{validade}}. A NR-01, no item 1.5.4.4.6, diz que a avaliação de riscos é um processo contínuo e que deve ser revista no prazo da norma ou antes, quando ocorrer alguma destas situações:
+
+- **Depois de implantar medidas de prevenção,** para avaliar o risco que sobrou.
+- **Quando mudam tecnologias, ambientes, processos ou a organização do trabalho.**
+- **Quando se identificam falhas** nas medidas de prevenção.
+- **Quando ocorre acidente ou doença** relacionados ao trabalho.
+- **Quando mudam os requisitos legais** aplicáveis.
+
+Organizações com sistema de gestão de segurança e saúde no trabalho certificado podem usar um prazo de até 3 anos. Fora isso, o prazo de {{validade}} é o teto, e não um intervalo fixo em que nada precisa ser olhado.
+
 ## O que é o PGR
 
 PGR quer dizer Programa de Gerenciamento de Riscos. É o documento em que a organização olha para o trabalho que os seus empregados fazem, identifica o que pode causar acidente ou adoecimento e decide o que fazer a respeito.
@@ -33,18 +47,6 @@ A NR-01 prevê tratamento diferenciado para microempreendedores individuais, mic
 ## E quando o serviço é terceirizado
 
 Num prédio com portaria, limpeza ou manutenção terceirizadas, o PGR dos trabalhadores é da empresa contratada. Mas a NR-01 pede que contratante e contratada troquem informações sobre os riscos do local, para que as medidas de prevenção se conversem. Na prática, o prédio deve pedir e guardar o PGR das empresas que trabalham ali, ou um documento que comprove que ele existe.
-
-## Qual é a validade
-
-A referência usada aqui é de {{validade}}. A NR-01, no item 1.5.4.4.6, diz que a avaliação de riscos é um processo contínuo e que deve ser revista no prazo da norma ou antes, quando ocorrer alguma destas situações:
-
-- **Depois de implantar medidas de prevenção,** para avaliar o risco que sobrou.
-- **Quando mudam tecnologias, ambientes, processos ou a organização do trabalho.**
-- **Quando se identificam falhas** nas medidas de prevenção.
-- **Quando ocorre acidente ou doença** relacionados ao trabalho.
-- **Quando mudam os requisitos legais** aplicáveis.
-
-Organizações com sistema de gestão de segurança e saúde no trabalho certificado podem ter um prazo diferente, conforme a própria norma. Fora isso, o prazo de {{validade}} é o teto, e não um intervalo fixo em que nada precisa ser olhado.
 
 ## O que conferir no documento
 
