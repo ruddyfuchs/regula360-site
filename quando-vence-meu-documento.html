@@ -801,6 +801,7 @@ function mostrar(d,rot){var chip='';
     +'<div class="gotcha" aria-hidden="true"><label for="av-site">Não preencha</label><input id="av-site" tabindex="-1" autocomplete="off"></div>'
     +'<label class="lgpd"><input type="checkbox" id="av-lgpd"> <span>Autorizo a Regula360 a me enviar o aviso de vencimento deste documento por e-mail e a entrar em contato. <a href="/privacidade">Política de privacidade</a></span></label>'
     +'<button class="btn btn-azul" type="button" id="av-btn">Quero ser avisado</button><p class="cx-aviso-msg" id="av-msg" role="alert"></p></div>';
+  if(d.codigo==='056')h+='<p class="cx-dica" style="margin-top:.9rem">Para o para-raios, a NBR 5419 pede inspeção a cada 1 ou 3 anos, conforme o prédio. Usamos 12 meses, o prazo que seguradoras e o processo do AVCB costumam pedir.</p>';
   r.innerHTML=h;
   if(!rot&&d.vence_em)ligarAviso(d);}
 function ligarAviso(d){var b=document.getElementById('av-btn'),msg=document.getElementById('av-msg');

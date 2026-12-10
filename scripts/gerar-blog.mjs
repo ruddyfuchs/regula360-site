@@ -18,6 +18,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { valePor } from './prazo-especial.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.regula360.com.br';
@@ -189,7 +190,7 @@ for (const a of artigos) {
     const itens = a.documentos.split(',').map((s) => s.trim()).filter(Boolean).map((cod) => {
       const d = DOCS.get(cod);
       if (!d) throw new Error(`blog-${a.slug}: documento ${cod} não tem página em conteudo-documentos`);
-      return `<li><a href="/${d.slug}">${esc(d.nome)}<span>vale ${prazoDoc(REGRAS[cod].vigencia_meses)} →</span></a></li>`;
+      return `<li><a href="/${d.slug}">${esc(d.nome)}<span>${valePor(cod, prazoDoc(REGRAS[cod].vigencia_meses))} →</span></a></li>`;
     });
     c.push(`<div class="docs-citados"><b>Prazos dos documentos deste artigo</b><ul>${itens.join('')}</ul></div>`);
   }

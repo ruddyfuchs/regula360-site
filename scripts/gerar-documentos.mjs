@@ -17,6 +17,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PRAZO_ESPECIAL, valePor } from './prazo-especial.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.regula360.com.br';
@@ -188,7 +189,8 @@ for (const d of docs) {
   const risco = seVencer(r.consequencia);
   const ufPag = d.uf || 'SP';
   const ondeVale = r.origem_da_validade === 'regra_da_uf' ? `Regra do estado de ${UF_NOME[ufPag]}; em outros estados o prazo pode ser outro.` : 'Regra nacional, igual em todos os estados.';
-  const respValidade = `${maiuscula(d.chamado)} vale ${prazo(r.vigencia_meses)} a partir da emissão (${r.base_legal}).`;
+  const especial = PRAZO_ESPECIAL[d.codigo];
+  const respValidade = especial?.resposta ?? `${maiuscula(d.chamado)} vale ${prazo(r.vigencia_meses)} a partir da emissão (${r.base_legal}).`;
   const comNumeros = (s) => s.split('{{validade_curta}}').join(prazoCurto(r.vigencia_meses)).split('{{validade}}').join(prazo(r.vigencia_meses));
   const PERGUNTAS = () => [[`Qual a validade ${de(d.chamado)}?`, `${respValidade} ${ondeVale}`], [`Quando começar a renovar ${d.chamado}?`, respRenovar],
     ...d.perguntas.map(([q, a]) => [comNumeros(q), comNumeros(a)])]; // sem 'o que acontece se vencer': a prova-faq proíbe preço (R$) em pergunta; o risco fica no quadro de cima
@@ -210,8 +212,8 @@ for (const d of docs) {
   const outros = d.relacionados.map((cod) => {
     const p = porCodigo.get(cod);
     const rr = dados.regras[cod];
-    return p ? `<li><a href="/${p.slug}">${esc(p.nome)}<span>vale ${prazo(rr.vigencia_meses)} →</span></a></li>`
-      : `<li><a href="/quando-vence-meu-documento?documento=${cod}">${esc(rr.documento)}<span>vale ${prazo(rr.vigencia_meses)} →</span></a></li>`;
+    return p ? `<li><a href="/${p.slug}">${esc(p.nome)}<span>${valePor(cod, prazo(rr.vigencia_meses))} →</span></a></li>`
+      : `<li><a href="/quando-vence-meu-documento?documento=${cod}">${esc(rr.documento)}<span>${valePor(cod, prazo(rr.vigencia_meses))} →</span></a></li>`;
   });
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'BreadcrumbList', itemListElement: [['Início', `${SITE}/`], ['Quando vence meu documento?', `${SITE}/quando-vence-meu-documento`], [d.nome, url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
@@ -224,9 +226,9 @@ for (const d of docs) {
   <span class="rb-cat">Validade de documentos</span>
   <h1>${esc(d.titulo)}</h1>
   <div class="rd-resp" id="resposta"><b>Resposta rápida</b>
-    <div class="rd-3"><div><small>Validade</small><strong>${prazo(r.vigencia_meses)}</strong></div><div><small>Comece a renovar</small><strong>${antesTxt} antes</strong></div><div><small>Base</small><strong>${esc(baseCurta(r.base_legal))}</strong></div></div>
+    <div class="rd-3"><div><small>${especial ? 'Inspeção a cada' : 'Validade'}</small><strong>${especial?.curto ?? prazo(r.vigencia_meses)}</strong></div><div><small>Comece a renovar</small><strong>${antesTxt} antes</strong></div><div><small>Base</small><strong>${esc(baseCurta(r.base_legal))}</strong></div></div>
     ${risco ? `<p class="rd-risco"><b>Se vencer:</b> ${esc(risco)}</p>` : ''}
-    <p class="rd-fonte">${baseCurta(r.base_legal) !== r.base_legal ? `Base completa: ${esc(r.base_legal)}. ` : ''}${ondeVale} Mesma regra da calculadora da Regula360, conferida em ${dataBR(dados.conferido_em)}.</p>
+    <p class="rd-fonte">${baseCurta(r.base_legal) !== r.base_legal ? `Base completa: ${esc(r.base_legal)}. ` : ''}${ondeVale} ${especial?.nota ?? `Mesma regra da calculadora da Regula360, conferida em ${dataBR(dados.conferido_em)}.`}</p>
   </div>
   <form class="rd-calc" action="/quando-vence-meu-documento" method="get">
     <input type="hidden" name="documento" value="${esc(d.codigo)}"><input type="hidden" name="uf" value="${ufPag}">
@@ -274,7 +276,7 @@ entreMarcadores('sitemap.xml', '  <!-- documentos -->', '  <!-- /documentos -->'
 // 3) o resumo para IAs (llms.txt)
 {
   const secao = ['## Validade de documentos', '', 'Uma página por documento com prazo: validade, quando começar a renovar, o que acontece se vencer e a calculadora já preenchida.', '',
-    ...docs.map((d) => { const r = dados.regras[chave(d)]; return `- [${d.titulo}](${SITE}/${d.slug}): vale ${prazo(r.vigencia_meses)} (${r.base_legal}).`; }), '', ''].join('\n');
+    ...docs.map((d) => { const r = dados.regras[chave(d)]; return `- [${d.titulo}](${SITE}/${d.slug}): ${valePor(chave(d), prazo(r.vigencia_meses))} (${r.base_legal}).`; }), '', ''].join('\n');
   let t = (disco('llms.txt') ?? '').split('\r\n').join('\n');
   t = t.replace(/## Validade de documentos\n[\s\S]*?(?=## )/, '');
   const k = t.indexOf('## Blog');
