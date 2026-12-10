@@ -15,7 +15,7 @@ calculadora: Tem o laudo de SPDA em mãos? Informe a data de emissão e veja qua
 
 SPDA quer dizer Sistema de Proteção contra Descargas Atmosféricas. É o conjunto que a maioria das pessoas chama de para-raios: os captores no topo do prédio, as descidas pela fachada ou pela estrutura e o aterramento no solo. A função é dar à descarga um caminho seguro até a terra, sem passar pela estrutura, pelas instalações ou pelas pessoas.
 
-A norma que rege o sistema no Brasil é a ABNT NBR 5419, revisada em 2015 e dividida em quatro partes. A parte 3 trata da instalação e da manutenção.
+A norma que rege o sistema no Brasil é a ABNT NBR 5419, dividida em quatro partes. A parte 3 trata da instalação e da manutenção.
 
 ## O que é o laudo
 
@@ -25,9 +25,9 @@ O laudo vem acompanhado de uma ART, a Anotação de Responsabilidade Técnica re
 
 ## De quanto em quanto tempo
 
-A NBR 5419-3 prevê dois tipos de inspeção: a visual, que confere o estado aparente do sistema, e a completa, que inclui as medições. A norma pede a inspeção visual todo ano e a completa em intervalo maior, que fica menor quando o prédio está em ambiente agressivo, como região litorânea ou área industrial.
+A ABNT NBR 5419 pede a inspeção periódica do sistema **a cada 1 ou 3 anos**, conforme o risco do prédio. O intervalo é de 1 ano em casos como ambiente com corrosão severa (litoral ou área industrial agressiva), risco de explosão, materiais tóxicos ou serviços essenciais. Nos demais prédios, em geral, é de 3 anos.
 
-Na prática, muitos prédios em São Paulo fazem o laudo completo uma vez por ano, porque é esse o documento que seguradoras, auditorias e o processo do AVCB costumam pedir dentro de 12 meses. Vale confirmar com o engenheiro responsável qual é a periodicidade adequada para o seu prédio e registrar essa data.
+Na prática, muitos prédios em São Paulo fazem o laudo uma vez por ano, porque é esse o documento que seguradoras, auditorias e o processo do AVCB costumam pedir dentro de 12 meses. Vale confirmar com o engenheiro responsável qual é a periodicidade adequada para o seu prédio e registrar essa data.
 
 Independentemente do intervalo, uma nova inspeção é recomendada depois de qualquer evento relevante: descarga que atingiu o prédio, obra na cobertura ou na fachada, troca de equipamentos no topo.
 

@@ -14,6 +14,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { valePor } from './prazo-especial.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.regula360.com.br';
@@ -124,7 +125,7 @@ for (const t of tipos) {
     const p = DOCS.get(d.codigo);
     const nome = p ? p.nome : d.documento;
     const href = p ? `/${p.slug}` : `/quando-vence-meu-documento?documento=${d.codigo}`;
-    return `<li><a href="${href}">${esc(nome)}<span>vale ${prazo(d.vigencia_meses)} →</span></a></li>`;
+    return `<li><a href="${href}">${esc(nome)}<span>${valePor(d.codigo, prazo(d.vigencia_meses))} →</span></a></li>`;
   });
   const [cT, cS, cL, cB] = t.chamada.split('|').map((s) => s.trim());
   const c = corpoHtml(t.corpo);
