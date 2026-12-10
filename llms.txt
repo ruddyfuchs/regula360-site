@@ -15,7 +15,7 @@ Contato: contato@regula360.com.br · documentos@regula360.com.br
 Cada frente é independente — o cliente começa pela dor maior e liga as outras quando quiser.
 
 - [Diagnóstico & Painel](https://www.regula360.com.br/diagnostico-e-painel) — até 30 dias. A operação inteira numa tela: base única por unidade, cidade e região, inventário de mais de 120 tipos de documento, painel de vencimentos por criticidade e plano de regularização priorizado.
-- [Regularização & gestão ativa](https://www.regula360.com.br/regularizacao-e-gestao-ativa) — contínuo. A Regula360 assume as pendências: priorização por risco, interface direta com os órgãos, painel em tempo real, reporte mensal e ponto único de contato.
+- [Regularização & gestão ativa](https://www.regula360.com.br/regularizacao-e-gestao-ativa) — contínuo. Priorização das pendências por risco, consulta e acompanhamento de protocolos, painel em tempo real, reporte mensal e ponto único de contato.
 - [Gestão mensal de boletos](https://www.regula360.com.br/gestao-mensal-de-boletos) — mensal. Conferência técnica de cada boleto antes do pagamento, com parecer em três posições: aprovar, aprovar com ressalvas ou não aprovar. Divergências ficam registradas.
 - [Auditoria & recuperação](https://www.regula360.com.br/auditoria-e-recuperacao) — 24 a 36 meses. Auditoria histórica linha a linha, cada achado com evidência, dossiê de contestação e acompanhamento da recuperação.
 

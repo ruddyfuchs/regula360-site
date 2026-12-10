@@ -38,9 +38,9 @@ O cliente recebe: inventário de mais de 120 tipos de documento; painel e relat�
 
 Página: https://www.regula360.com.br/regularizacao-e-gestao-ativa
 
-A Regula360 assume as pendências, com priorização por risco e interface direta com os órgãos.
+A Regula360 prioriza as pendências por risco e oferece consulta e acompanhamento de protocolos. A abertura dos protocolos e os trâmites nos órgãos ficam com o cliente ou o fornecedor.
 
-O cliente recebe: condução junto aos órgãos; painel em tempo real e reporte mensal; ponto único de contato.
+O cliente recebe: consulta e acompanhamento de protocolos; painel em tempo real e reporte mensal; ponto único de contato.
 
 ### 03 — Gestão mensal de boletos (mensal)
 
