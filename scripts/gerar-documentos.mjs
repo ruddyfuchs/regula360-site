@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PRAZO_ESPECIAL, valePor } from './prazo-especial.mjs';
+import { blocoVideo } from './videos.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.regula360.com.br';
@@ -235,7 +236,7 @@ for (const d of docs) {
     <label>Quando vence o seu? Informe a data de emissão:<input type="date" name="emissao" required></label>
     <button class="btn btn-azul" type="submit">Calcular o vencimento →</button>
   </form>
-  <div class="resumo"><b>Em 20 segundos</b>${esc(comNumeros(d.resumo))}</div>
+  ${blocoVideo(d.slug)}<div class="resumo"><b>Em 20 segundos</b>${esc(comNumeros(d.resumo))}</div>
   ${c.join('\n  ')}
   <h2>Perguntas rápidas</h2>
   ${PERGUNTAS().map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join(' ')}
