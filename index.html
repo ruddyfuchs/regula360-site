@@ -603,6 +603,52 @@ header.topo .btn-topo:hover{background:#fff;color:var(--azul-deep)}
 @media(max-width:900px){.hero{display:flex;flex-direction:column}.hero-grid{display:contents}.hero-grid>div:first-child{order:1}.consulta{order:2;margin-top:2rem}.hero-anim{order:3;margin-top:2.5rem}}
 @media(max-width:760px){.cq-linha,.cq-linha.dois{grid-template-columns:1fr}.cq-res.on{grid-template-columns:1fr}.consulta{padding:1.2rem}}
 </style>
+<style id="v3">
+/* topo escuro com a auditoria ao vivo */
+.hero{max-width:none;background:var(--grafite-deep);color:var(--osso);padding:4.5rem max(var(--gutter),calc((100% - 1280px)/2 + var(--gutter))) 0}
+.hero-grid{grid-template-columns:1fr 1.05fr;gap:3.5rem;align-items:center}
+.hero h1{color:var(--osso);font-size:clamp(2.4rem,4.6vw,3.9rem)}
+.hero h1 em,.hero .olho{color:var(--azul-luz-txt)}
+.hero-sub{color:rgba(244,240,232,.76)}
+.hero .btn-azul{background:var(--azul-luz);color:var(--grafite-deep)}
+.hero .btn-linha{border-color:rgba(244,240,232,.5);color:var(--osso)}
+.hero-micro{color:rgba(244,240,232,.6)}
+.hero .scan-grid{display:block;color:var(--grafite);border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.65)}
+.hero .scan-doc{border:0;border-radius:0;box-shadow:none;padding:1rem 1.4rem .6rem}
+.hero .scan-doc .rub{padding-top:.3rem;padding-bottom:.3rem;font-size:.8rem}
+.hero .scan-grid .veredito{display:grid;grid-template-columns:1fr auto;gap:0 1.5rem;align-items:center;position:static;border:0;border-radius:0;margin:0;padding:1rem 1.4rem;background:var(--osso-soft);color:var(--grafite);box-shadow:none}
+.hero .veredito .vt{grid-column:1;color:var(--steel);margin:0}
+.hero .veredito .vv{grid-column:1;font-size:1.3rem;color:var(--ambar-txt);margin:0}
+.hero .veredito .vlin{display:none}
+.hero .veredito .veco{grid-column:2;grid-row:1/3;text-align:right;border:0;margin:0;padding:0;font-size:.68rem;color:var(--steel);max-width:30ch}
+.hero .veredito .veco b{display:block;font-size:1.7rem;color:var(--vermelho)}
+.hero .consulta{color:var(--grafite);position:relative;top:3.2rem;margin-top:0;box-shadow:0 24px 50px -24px rgba(0,0,0,.35)}
+.regua-fio{display:none}
+#servicos{padding-top:8.5rem}
+.caso-chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:-1rem}
+.caso-chips button{font:600 .82rem var(--display);padding:.65rem 1.2rem;border-radius:999px;border:1px solid var(--linha);background:#fff;color:var(--grafite);cursor:pointer}
+.caso-chips button[aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#fff}
+.caso-frase{color:var(--steel);margin:1rem 0 2rem}
+.servicos-grid{grid-template-columns:repeat(4,1fr)}
+.card-serv{padding:1.5rem}.card-serv h3{font-size:1.12rem}
+.card-serv.rec{border:2px solid var(--azul);box-shadow:0 24px 44px -26px rgba(28,90,115,.5)}
+.card-serv.rec::before{content:'Comece por aqui';position:absolute;top:-11px;left:1.4rem;background:var(--azul);color:#fff;font:700 .58rem var(--display);letter-spacing:.12em;text-transform:uppercase;padding:.25rem .65rem;border-radius:2px}
+/* painel no escuro */
+.gv-grid{grid-template-columns:.85fr 1.15fr}
+section.gv.escuro{background:var(--grafite);color:var(--osso);border:0}
+.escuro .sec-olho{color:var(--azul-luz-txt)}.escuro .sec-titulo{color:var(--osso)}.escuro .sec-titulo em{color:var(--azul-luz-txt)}
+.escuro .sec-desc,.escuro .gv-via{color:rgba(244,240,232,.75)}.escuro .gv-via b{color:var(--osso)}.escuro .gv-via .d{background:var(--azul-luz)}
+.escuro .painel{color:var(--grafite)}
+.cf-grid{align-items:center}
+.cf-grid .hero-anim{color:var(--grafite)}
+.duas{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5rem;align-items:start}
+.duas .sec-cab{margin:0}.duas .anexo{max-width:none}
+#perguntas{display:grid;grid-template-columns:.8fr 1.2fr;gap:3.5rem;align-items:start}
+#perguntas .sec-cab{margin:0}
+@media(max-width:1000px){.hero-grid,.duas,#perguntas,.gv-grid{grid-template-columns:1fr}.servicos-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.hero .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:2.2rem}.hero .hero-grid>*{order:0!important;margin:0!important;min-width:0}}
+@media(max-width:600px){.servicos-grid{grid-template-columns:1fr}.hero{padding-top:2.5rem}.hero .scan-doc{padding:.8rem .9rem}.hero .scan-grid .veredito{grid-template-columns:1fr}.hero .veredito .veco{grid-column:1;grid-row:auto;text-align:left;max-width:none}}
+</style>
 </head>
 <body>
 
@@ -634,6 +680,35 @@ header.topo .btn-topo:hover{background:#fff;color:var(--azul-deep)}
   </g>
 </defs></svg>
 
+<style id="v3b">
+body{font-weight:400}
+.sec-cab{max-width:74ch}.sec-desc{max-width:58ch}
+.hero-sub{font-size:1.2rem;max-width:34ch}.hero-sub b{color:var(--osso);font-weight:600}
+.hero .scan-doc .rub{font-size:.9rem;padding-top:.5rem;padding-bottom:.5rem}
+.hero .scan-doc .rub .ok,.hero .scan-doc .rub .badge{font-size:.68rem}
+.mais-rub{font-size:.76rem;color:var(--verde);padding:.6rem 0 .3rem}
+.hero .veredito .veco b::before{content:'R$ '}
+.hero .veredito .vv{font-size:1.5rem}
+.cat{background:#fff}.cat b{font-size:.95rem;margin-bottom:.7rem}
+.cat .links{display:flex;flex-wrap:wrap;gap:.4rem}
+.cat .links a{font-size:.76rem;border:1px solid var(--linha);border-radius:999px;padding:.3rem .7rem;color:var(--azul);font-weight:600}
+.cat .links a:hover{border-color:var(--azul);background:var(--papel)}
+.cobra-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.cobra{background:#fff;border-radius:6px;border-top:3px solid var(--azul);padding:1.8rem}
+.cobra small{font:600 .62rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+.cobra strong{display:block;font:700 1.6rem var(--display);color:var(--azul);margin:.5rem 0 .6rem;letter-spacing:-.02em}
+.cobra p{font-size:.92rem;color:var(--steel)}.cobra b{color:var(--grafite)}
+.cobra-nota{margin-top:1.2rem;font-size:.85rem;color:var(--steel)}
+@media(max-width:900px){.cobra-g{grid-template-columns:1fr}}
+@media(max-width:600px){
+ .hero{padding-top:1.6rem}.hero .hero-grid{gap:1.4rem}
+ .hero .olho{font-size:.62rem;margin-bottom:.8rem}.hero h1{font-size:2.05rem;margin-bottom:.9rem}
+ .hero-sub{font-size:1rem;margin-bottom:1.2rem}
+ .hero-ctas{flex-wrap:nowrap;gap:.6rem}.hero-ctas .btn{padding:.8rem .9rem;font-size:.8rem;justify-content:center}
+ .hero-ctas .btn-azul{flex:1}.hero-micro{display:none}
+ .hero .scan-doc .rub{font-size:.82rem;padding-top:.35rem;padding-bottom:.35rem}
+}
+</style>
 <header class="topo">
   <div class="topo-in">
     <a class="marca" href="#" aria-label="Regula360">
@@ -652,30 +727,35 @@ header.topo .btn-topo:hover{background:#fff;color:var(--azul-deep)}
       <div>
         <p class="olho">Governança regulatória e financeira</p>
         <h1>Sua operação regular. Custo <em>sob controle.</em></h1>
-        <p class="hero-sub">A camada permanente que mantém seus imóveis — de uma unidade a um portfólio inteiro — em dia com a documentação e com os custos medidos contra a nossa própria base. Tudo numa só tela.</p>
+        <p class="hero-sub">Conferimos cada conta e cada documento do seu imóvel e devolvemos um parecer claro: <b>aprovar, aprovar com ressalvas ou não aprovar.</b></p>
         <div class="hero-ctas">
           <a class="btn btn-azul" href="#contato">Quero meu diagnóstico →</a>
           <a class="btn btn-linha" href="#como-funciona">Como funciona</a>
         </div>
         <p class="hero-micro">Diagnóstico em até 30 dias · análise inicial de 1 documento, sem custo</p>
       </div>
-      <div class="hero-anim">
-        <div class="hero-docs" aria-hidden="true"><i class="d1" data-n="AVCB"></i><i class="d2" data-n="Laudo SPDA"></i><i class="d3" data-n="Convenção"></i><i class="d4" data-n="PMOC"></i><i class="d5" data-n="Prestação de contas"></i></div>
-        <span class="pc tl"></span><span class="pc tr"></span><span class="pc bl"></span><span class="pc br"></span>
-        <div class="hero-steps"><b id="st-medir">medir</b><i>→</i><b id="st-padrao">padrão</b><i>→</i><b id="st-conforme">conforme</b></div>
-        <svg id="arco" viewBox="0 0 400 400" role="img" aria-label="Uma régua de medição dobrando em 360 graus até virar o símbolo do Regula360">
-          <line class="base" id="a-base" x1="40" y1="210" x2="360" y2="210" stroke-width="2" opacity="0"/>
-          <path class="ring" id="a-ring" d="M220.84 81.82 A120 120 0 1 1 179.16 81.82" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="712" stroke-dashoffset="712"/>
-          <g id="a-ticks" aria-hidden="true"></g>
-          <g id="a-nums" aria-hidden="true"></g>
-          <g id="a-marker" opacity="0" aria-hidden="true"><path d="M0 -8 L7 4 L-7 4 Z" fill="#2E7D99"/><text class="mval" y="-16" text-anchor="middle">0°</text></g>
-          <text id="a-360" class="big360" aria-hidden="true" x="200" y="214" text-anchor="middle" opacity="0">360°</text>
-          <g id="a-lar" opacity="0"><line x1="320" y1="200" x2="298" y2="200" stroke="#C0653A" stroke-width="3"/><line x1="200" y1="320" x2="200" y2="298" stroke="#C0653A" stroke-width="3"/><line x1="80" y1="200" x2="102" y2="200" stroke="#C0653A" stroke-width="3"/></g><circle id="a-dot" cx="200" cy="62" r="4.6" fill="#C0653A" opacity="0"/><line id="a-ind" x1="200" y1="64" x2="200" y2="104" stroke="#C0653A" stroke-width="4.6" stroke-linecap="round" opacity="0"/>
-        </svg>
-        <div class="hero-payoff">360° · visão completa e contínua</div>
-        <div class="hero-tag">Da régua à regra. Da regra à regularidade.</div>
-        <button class="arco-replay" id="arco-replay" type="button">↻ ver a régua virar 360°</button>
+      <div class="scan-grid" id="scan">
+      <div class="scan-doc">
+        <div class="scan-doc-top"><span>Prestação de contas · exemplo</span><span>Competência 05/2026</span></div>
+        <div class="rub"><span class="rn">Limpeza e conservação<span class="ok">✓ na referência</span></span><span class="rv">R$ 18.450</span></div>
+        <div class="rub"><span class="rn">Segurança patrimonial<span class="ok">✓ na referência</span></span><span class="rv">R$ 32.780</span></div>
+        <div class="rub achado"><span class="rn">Manutenção predial<span class="badge">ACHADO 1 · acima da referência da tipologia</span></span><span class="rv">R$ 39.680</span></div>
+        <div class="rub"><span class="rn">Administração<span class="ok">✓ na referência</span></span><span class="rv">R$ 8.900</span></div>
+        <div class="rub"><span class="rn">Água e esgoto<span class="ok">✓ na referência</span></span><span class="rv">R$ 9.870</span></div>
+        <div class="rub"><span class="rn">Energia (áreas comuns)<span class="ok">✓ na referência</span></span><span class="rv">R$ 14.220</span></div>
+        <div class="rub achado"><span class="rn">Conservação de elevadores<span class="badge">ACHADO 2 · duplicidade — mesmo contrato, dois lançamentos</span></span><span class="rv">R$ 6.400</span></div>
+                        <div class="rub achado"><span class="rn">Serviços eventuais<span class="badge">ACHADO 3 · sem lastro contratual localizado</span></span><span class="rv">R$ 7.600</span></div>
+                        <div class="mais-rub">+ 4 rubricas dentro da referência</div><div class="scanline" aria-hidden="true"></div>
       </div>
+      <aside class="veredito" aria-label="Veredito do exemplo">
+        <div class="vt">Veredito do mês</div>
+        <div class="vv">Aprovar com ressalvas</div>
+        <div class="vlin"><span>Rubricas conferidas</span><b>12</b></div>
+        <div class="vlin"><span>Dentro da referência</span><b>9</b></div>
+        <div class="vlin"><span>Achados</span><b style="color:var(--vermelho)">3</b></div>
+        <div class="veco"><b data-conta="53680">0</b>em revisão — o que entra em contestação neste exemplo</div>
+      </aside>
+    </div>
     </div>
     <div class="consulta" id="consulta">
       <span class="pc tl"></span><span class="pc tr"></span><span class="pc bl"></span><span class="pc br"></span>
@@ -704,20 +784,16 @@ header.topo .btn-topo:hover{background:#fff;color:var(--azul-deep)}
   </section>
   <div class="regua-fio"></div>
 
-  <!-- COMO PENSAMOS -->
-  <section class="sec">
-    <div class="sec-cab"><p class="sec-olho">Como pensamos</p><h2 class="sec-titulo">Três pilares que tiram a operação do <em>modo reativo.</em></h2></div>
-    <div class="pilares-grid">
-      <div class="pilar"><div class="n">01</div><h3>Visibilidade</h3><p>Mapeamento completo da situação documental e financeira, com leitura executiva por unidade, cidade e região.</p></div>
-      <div class="pilar"><div class="n">02</div><h3>Controle</h3><p>Governança contínua: acompanhamento de vencimentos, pendências e inconsistências — antes que virem problema ou passivo.</p></div>
-      <div class="pilar"><div class="n">03</div><h3>Otimização</h3><p>Regularização ativa, validação recorrente de despesas e auditoria histórica para gerar economia estrutural e mensurável.</p></div>
-    </div>
-    <p class="pilar-fecho">Visibilidade torna a regularidade visível. Controle a torna contínua. Otimização a torna lucrativa.</p>
-  </section>
-
   <!-- SERVIÇOS -->
-  <section class="sec" id="servicos" style="padding-top:0">
-    <div class="sec-cab"><p class="sec-olho">O que entregamos</p><h2 class="sec-titulo">Quatro frentes, com <em>excelência.</em></h2><p class="sec-desc">Você começa onde a dor é maior. Em todas: analisamos documentos, controlamos vencimentos e auditamos as contas contra a nossa base.</p></div>
+  <section class="sec" id="servicos">
+    <div class="sec-cab"><p class="sec-olho">Qual é o seu caso?</p><h2 class="sec-titulo">Comece onde a dor é <em>maior.</em></h2></div>
+    <div class="caso-chips" role="group" aria-label="Qual é o seu caso?">
+      <button type="button" aria-pressed="true" data-r="3,4" data-f="Sou síndico ou conselheiro e quero saber se estou pagando certo.">Condomínio residencial</button>
+      <button type="button" aria-pressed="false" data-r="1,2" data-f="Preciso saber o que está vencido e resolver antes da fiscalização ou do seguro.">Prédio comercial</button>
+      <button type="button" aria-pressed="false" data-r="1,3" data-f="Tenho várias lojas ou unidades e preciso ver tudo numa tela só.">Shopping ou rede de lojas</button>
+      <button type="button" aria-pressed="false" data-r="1,2" data-f="Tenho licenças e laudos com prazos diferentes e risco de interdição.">Galpão ou indústria</button>
+    </div>
+    <p class="caso-frase" id="caso-frase">Sou síndico ou conselheiro e quero saber se estou pagando certo.</p>
     <div class="servicos-grid">
       <div class="card-serv"><div class="cs-top"><div class="num">01</div><span class="prazo">até 30 dias</span></div><h3>Diagnóstico &amp; Painel</h3><p>A operação inteira numa tela: base única por unidade, cidade e região, com painel vivo de vencimentos e criticidade.</p><div class="recebe">Você recebe</div><ul><li>Inventário de 120+ tipos de documento</li><li>Painel + relatório executivo</li><li>Plano de regularização priorizado</li></ul><a class="mais" href="/diagnostico-e-painel">Ver como funciona →</a></div>
       <div class="card-serv"><div class="cs-top"><div class="num">02</div><span class="prazo">contínuo</span></div><h3>Regularização &amp; gestão ativa</h3><p>Priorização das pendências por risco e consulta e acompanhamento de protocolos.</p><div class="recebe">Você recebe</div><ul><li>Consulta e acompanhamento de protocolos</li><li>Painel em tempo real + reporte mensal</li><li>Ponto único de contato</li></ul><a class="mais" href="/regularizacao-e-gestao-ativa">Ver como funciona →</a></div>
@@ -727,73 +803,8 @@ header.topo .btn-topo:hover{background:#fff;color:var(--azul-deep)}
     <div class="mod-livre"><span class="selo">Contrate 1 ou todas</span><span><b>Cada frente é independente.</b> Comece só pelo Diagnóstico e ligue as outras quando quiser — o painel cresce com você.</span></div>
   </section>
 
-  <!-- MEDIDOR DE PARECER -->
-  <section class="parecer"><div class="sec"><div class="parecer-grid">
-    <div>
-      <p class="sec-olho">O parecer</p>
-      <h2 class="sec-titulo">Você não recebe planilha. Recebe um <em>parecer.</em></h2>
-      <p class="sec-desc">Cada boleto e prestação de contas conferida contra a base. No fim do mês, o veredito volta pra sua mão em três posições — com a recomendação clara de pagar, contestar ou reter. <b>Passe o mouse ou toque para ver.</b></p>
-      <p style="margin-top:1.2rem"><a href="/gestao-mensal-de-boletos" style="font:600 .88rem var(--display);color:var(--azul)">Como funciona a gestão mensal de boletos →</a></p>
-    </div>
-    <div class="medidor">
-      <div class="mt">Parecer do mês · exemplo</div>
-      <svg viewBox="0 0 240 130" aria-hidden="true">
-        <path class="med-arco" d="M40 116 A 80 80 0 0 1 74 50" stroke="#2E7D52"/>
-        <path class="med-arco" d="M83 44 A 80 80 0 0 1 157 44" stroke="#B7791F"/>
-        <path class="med-arco" d="M166 50 A 80 80 0 0 1 200 116" stroke="#B23A2E"/>
-        <g class="med-ponteiro" id="ponteiro" style="transform:rotate(0deg)"><line x1="120" y1="108" x2="120" y2="46" stroke="#34383D" stroke-width="3" stroke-linecap="round"/><circle cx="120" cy="108" r="6" fill="#34383D"/></g>
-      </svg>
-      <div class="med-valor" id="med-valor" style="color:var(--ambar-txt)">Aprovar com ressalvas</div>
-      <div class="med-botoes" role="group" aria-label="Posições do parecer">
-        <button type="button" data-v="ok" data-ang="-58" aria-pressed="false">APROVAR</button>
-        <button type="button" data-v="rs" data-ang="0" aria-pressed="true">RESSALVAS</button>
-        <button type="button" data-v="no" data-ang="58" aria-pressed="false">NÃO APROVAR</button>
-      </div>
-      <div class="med-reco" id="med-reco">Recomendação: <b>pagar com contestação parcial dos itens em ressalva.</b></div>
-    </div>
-  </div></div></section>
-
-  <!-- AUDITORIA AO VIVO (varredura) -->
-  <section class="sec" id="ao-vivo">
-    <div class="sec-cab"><p class="sec-olho">Auditoria ao vivo</p><h2 class="sec-titulo">Veja a régua <em>passar</em> na prestação.</h2><p class="sec-desc">É o que fazemos com cada prestação de contas: comparamos linha a linha com a nossa base. O que está dentro da referência recebe o ✓. O que destoa vira <b>achado</b> — com o motivo. No fim, um veredito.</p></div>
-    <div class="scan-grid" id="scan">
-      <div class="scan-doc">
-        <div class="scan-doc-top"><span>Prestação de contas · exemplo</span><span>Competência 05/2026</span></div>
-        <div class="rub"><span class="rn">Limpeza e conservação<span class="ok">✓ na referência</span></span><span class="rv">R$ 18.450</span></div>
-        <div class="rub"><span class="rn">Segurança patrimonial<span class="ok">✓ na referência</span></span><span class="rv">R$ 32.780</span></div>
-        <div class="rub achado"><span class="rn">Manutenção predial<span class="badge">ACHADO 1 · acima da referência da tipologia</span></span><span class="rv">R$ 39.680</span></div>
-        <div class="rub"><span class="rn">Administração<span class="ok">✓ na referência</span></span><span class="rv">R$ 8.900</span></div>
-        <div class="rub"><span class="rn">Água e esgoto<span class="ok">✓ na referência</span></span><span class="rv">R$ 9.870</span></div>
-        <div class="rub"><span class="rn">Energia (áreas comuns)<span class="ok">✓ na referência</span></span><span class="rv">R$ 14.220</span></div>
-        <div class="rub achado"><span class="rn">Conservação de elevadores<span class="badge">ACHADO 2 · duplicidade — mesmo contrato, dois lançamentos</span></span><span class="rv">R$ 6.400</span></div>
-        <div class="rub"><span class="rn">Jardinagem<span class="ok">✓ na referência</span></span><span class="rv">R$ 3.150</span></div>
-        <div class="rub"><span class="rn">Seguros<span class="ok">✓ na referência</span></span><span class="rv">R$ 2.980</span></div>
-        <div class="rub achado"><span class="rn">Serviços eventuais<span class="badge">ACHADO 3 · sem lastro contratual localizado</span></span><span class="rv">R$ 7.600</span></div>
-        <div class="rub"><span class="rn">Fundo de reserva<span class="ok">✓ na referência</span></span><span class="rv">R$ 5.000</span></div>
-        <div class="rub"><span class="rn">Despesas bancárias<span class="ok">✓ na referência</span></span><span class="rv">R$ 640</span></div>
-        <div class="scanline" aria-hidden="true"></div>
-      </div>
-      <aside class="veredito" aria-label="Veredito do exemplo">
-        <div class="vt">Veredito do mês</div>
-        <div class="vv">Aprovar com ressalvas</div>
-        <div class="vlin"><span>Rubricas conferidas</span><b>12</b></div>
-        <div class="vlin"><span>Dentro da referência</span><b>9</b></div>
-        <div class="vlin"><span>Achados</span><b style="color:var(--vermelho)">3</b></div>
-        <div class="veco"><b data-conta="53680">0</b>em revisão — o que entra em contestação neste exemplo (R$)</div>
-      </aside>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="stats"><div class="stats-in">
-    <div class="stat"><div class="n"><em>+</em><span data-conta="45">0</span></div><div class="l">anos somados pelos sócios</div></div>
-    <div class="stat"><div class="n"><span data-conta="120">0</span><em>+</em></div><div class="l">tipos de documento mapeados</div></div>
-    <div class="stat"><div class="n"><span data-conta="72">0</span></div><div class="l">centros de custo na base</div></div>
-    <div class="stat"><div class="n"><span data-conta="9">0</span></div><div class="l">estados acompanhados</div></div>
-  </div></section>
-
   <!-- GESTÃO À VISTA -->
-  <section class="gv"><div class="sec"><div class="gv-grid">
+  <section class="gv escuro"><div class="sec"><div class="gv-grid">
     <div>
       <p class="sec-olho">Gestão à vista</p>
       <h2 class="sec-titulo">A operação inteira numa <em>só tela.</em></h2>
@@ -824,14 +835,7 @@ header.topo .btn-topo:hover{background:#fff;color:var(--azul-deep)}
   <!-- GOVERNANÇA DOCUMENTAL -->
   <section class="sec" id="documentos">
     <div class="sec-cab"><p class="sec-olho">Governança documental</p><h2 class="sec-titulo">Cada documento que mantém o prédio <em>operando.</em></h2><p class="sec-desc">Mais de 120 tipos por unidade, cada um com base legal, status e vencimento. Documento vencido ou incompatível com o uso vira risco de <b>interdição, multa e seguro questionado</b>.</p></div>
-    <div class="categorias">
-      <div class="cat"><b>Segurança / Incêndio</b><span>AVCB · CLCB · CA, extintores, hidrantes, brigada, iluminação de emergência</span></div>
-      <div class="cat"><b>Elétrica / SPDA</b><span>Laudo SPDA (NBR 5419), termografia, ART (NR-10), grupo gerador</span></div>
-      <div class="cat"><b>Predial / Civil</b><span>Habite-se, inspeção predial, fachada, ART/RRT, elevadores</span></div>
-      <div class="cat"><b>Ambiental / Saúde</b><span>PMOC, potabilidade da água, qualidade do ar, pragas, resíduos</span></div>
-      <div class="cat"><b>Jurídico / Condominial</b><span>Matrícula, averbações, convenção, regimento, atas, alvará</span></div>
-      <div class="cat"><b>Contratos / Seguros</b><span>Apólice predial/RC, contratos de facilities, locação, certidões</span></div>
-    </div>
+    <div class="categorias"><div class="cat"><b>Segurança e incêndio</b><div class="links"><a href="/avcb-validade">AVCB</a><a href="/recarga-de-extintores-validade">Extintores</a><a href="/hidrantes-validade">Hidrantes</a><a href="/iluminacao-de-emergencia-validade">Iluminação de emergência</a></div></div><div class="cat"><b>Elétrica e para-raios</b><div class="links"><a href="/laudo-de-spda-validade">Laudo de SPDA</a><a href="/laudo-de-termografia-validade">Termografia</a><a href="/laudo-instalacoes-eletricas-validade">Instalações elétricas</a><a href="/manutencao-do-gerador-validade">Gerador</a></div></div><div class="cat"><b>Predial e civil</b><div class="links"><a href="/alvara-de-elevadores-validade">Elevadores</a><a href="/blog-inspecao-predial-nbr-16747">Inspeção predial</a><a href="/laudo-de-ancoragem-validade">Ancoragem</a></div></div><div class="cat"><b>Ambiental e saúde</b><div class="links"><a href="/pmoc-validade">PMOC</a><a href="/analise-da-agua-validade">Água</a><a href="/limpeza-caixa-dagua-validade">Caixa d’água</a><a href="/controle-de-pragas-validade">Pragas</a></div></div><div class="cat"><b>Jurídico e condominial</b><div class="links"><a href="/o-que-meu-imovel-precisa-ter">O que o seu imóvel precisa ter</a></div></div><div class="cat"><b>Contratos e seguros</b><div class="links"><a href="/blog-renovacao-do-seguro-do-condominio">Seguro do condomínio</a><a href="/blog-reajuste-de-contrato">Reajuste de contrato</a></div></div></div>
     <div class="doc-nums">
       <div class="doc-num"><div class="n">120<em>+</em></div><div class="l">tipos de documento mapeados</div></div>
       <div class="doc-num"><div class="n">22</div><div class="l">categorias de despesa auditadas</div></div>
@@ -899,30 +903,30 @@ header.topo .btn-topo:hover{background:#fff;color:var(--azul-deep)}
         <div class="tl-item rev"><span class="tl-n">2</span><h3>Conferimos contra a régua</h3><p>O sistema compara seus custos com a base — por m² e por tipologia — e um sócio revisa pessoalmente cada apontamento.</p></div>
         <div class="tl-item rev"><span class="tl-n">3</span><h3>Parecer em <span class="metrica">5 dias úteis</span></h3><p>Apresentado numa conversa de 20 minutos, sem compromisso. O diagnóstico completo sai em até 30 dias.</p></div>
       </div>
-      <aside class="cf-recap">
-        <div class="rr">No fim</div>
-        <div class="big">5 dias</div>
-        <h3>Um parecer, assinado por um sócio.</h3>
-        <p>Nada sai daqui como "equipe técnica". Você recebe os apontamentos numa conversa de 20 minutos, sem compromisso — e só marcamos se houver achado concreto na mesa.</p>
-        <ul>
-          <li><b>1 documento</b> basta para começar</li>
-          <li>Confidencial, tratado sob a <b>LGPD</b></li>
-          <li>Diagnóstico completo em até <b>30 dias</b></li>
-        </ul>
-      </aside>
+      <div class="hero-anim">
+        <div class="hero-docs" aria-hidden="true"><i class="d1" data-n="AVCB"></i><i class="d2" data-n="Laudo SPDA"></i><i class="d3" data-n="Convenção"></i><i class="d4" data-n="PMOC"></i><i class="d5" data-n="Prestação de contas"></i></div>
+        <span class="pc tl"></span><span class="pc tr"></span><span class="pc bl"></span><span class="pc br"></span>
+        <div class="hero-steps"><b id="st-medir">medir</b><i>→</i><b id="st-padrao">padrão</b><i>→</i><b id="st-conforme">conforme</b></div>
+        <svg id="arco" viewBox="0 0 400 400" role="img" aria-label="Uma régua de medição dobrando em 360 graus até virar o símbolo do Regula360">
+          <line class="base" id="a-base" x1="40" y1="210" x2="360" y2="210" stroke-width="2" opacity="0"/>
+          <path class="ring" id="a-ring" d="M220.84 81.82 A120 120 0 1 1 179.16 81.82" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="712" stroke-dashoffset="712"/>
+          <g id="a-ticks" aria-hidden="true"></g>
+          <g id="a-nums" aria-hidden="true"></g>
+          <g id="a-marker" opacity="0" aria-hidden="true"><path d="M0 -8 L7 4 L-7 4 Z" fill="#2E7D99"/><text class="mval" y="-16" text-anchor="middle">0°</text></g>
+          <text id="a-360" class="big360" aria-hidden="true" x="200" y="214" text-anchor="middle" opacity="0">360°</text>
+          <g id="a-lar" opacity="0"><line x1="320" y1="200" x2="298" y2="200" stroke="#C0653A" stroke-width="3"/><line x1="200" y1="320" x2="200" y2="298" stroke="#C0653A" stroke-width="3"/><line x1="80" y1="200" x2="102" y2="200" stroke="#C0653A" stroke-width="3"/></g><circle id="a-dot" cx="200" cy="62" r="4.6" fill="#C0653A" opacity="0"/><line id="a-ind" x1="200" y1="64" x2="200" y2="104" stroke="#C0653A" stroke-width="4.6" stroke-linecap="round" opacity="0"/>
+        </svg>
+        <div class="hero-payoff">360° · visão completa e contínua</div>
+        <div class="hero-tag">Da régua à regra. Da regra à regularidade.</div>
+        <button class="arco-replay" id="arco-replay" type="button">↻ ver a régua virar 360°</button>
+      </div>
     </div>
   </section>
 
   <!-- COMO COBRAMOS -->
   <section class="gv"><div class="sec">
     <div class="sec-cab"><p class="sec-olho">Como cobramos</p><h2 class="sec-titulo">Sem cheque em <em>branco.</em></h2></div>
-    <div class="anexo">
-      <div class="rot">Anexo A — Modelo comercial</div>
-      <div class="clausula"><span class="num">1.</span><span>O honorário é definido <b>antes</b> de qualquer trabalho começar — valor fixo por escopo no Diagnóstico e na Regularização.</span></div>
-      <div class="clausula"><span class="num">2.</span><span>No Painel e na Gestão de boletos, mensalidade por imóvel acompanhado, e o valor por imóvel cai conforme a carteira cresce. Sem surpresa.</span></div>
-      <div class="clausula"><span class="num">3.</span><span>Na Auditoria, você pode escolher <b>não pagar nada fixo</b>: só uma parte do que efetivamente voltar ao caixa, com prova. Valor apenas identificado não conta. Nosso interesse é o mesmo que o seu.</span></div>
-      <div class="clausula"><span class="num">4.</span><span class="fecho">Condições formalizadas em proposta, por escrito, <u>antes</u> de qualquer trabalho.</span></div>
-    </div>
+    <div class="cobra-g"><div class="cobra"><small>Diagnóstico e Regularização</small><strong>Valor fixo</strong><p>Definido por escopo <b>antes</b> de qualquer trabalho começar.</p></div><div class="cobra"><small>Painel e Boletos</small><strong>Mensalidade</strong><p>Por imóvel acompanhado. O valor por imóvel cai conforme a carteira cresce. Sem surpresa.</p></div><div class="cobra"><small>Auditoria</small><strong>Só sobre o que voltar</strong><p>Você pode escolher <b>não pagar nada fixo</b>: só uma parte do que efetivamente voltar ao caixa, com prova. Valor apenas identificado não conta.</p></div></div><p class="cobra-nota">Condições formalizadas em proposta, por escrito, antes de qualquer trabalho.</p>
   </div></section>
 
 <!-- blog: GERADO por scripts/gerar-blog.mjs, não edite aqui -->
@@ -1415,6 +1419,13 @@ $('cq-l').onsubmit=function(e){e.preventDefault();var t=$('cq-tipo'),tv=t.value,
     res.innerHTML='<div><div class="cq-frase"><b>'+esc(tn)+'</b> em São Paulo precisa de <b>'+ds.length+' documentos</b> em dia.</div><div class="cq-lista">'+ds.slice(0,6).map(function(x){return '<span>'+esc(C[x.codigo]||x.documento)+'</span>'}).join('')+(ds.length>6?'<span>+ '+(ds.length-6)+'</span>':'')+'</div></div>'+acoes('Quero saber quais eu tenho →','Ver a lista completa','/o-que-meu-imovel-precisa-ter?tipo='+tv);
     res.className='cq-res on';});};
 })();
+</script>
+<script>
+document.querySelectorAll('.caso-chips button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.caso-chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  document.getElementById('caso-frase').textContent=b.dataset.f;marca(b.dataset.r.split(','))})});
+function marca(r){document.querySelectorAll('.servicos-grid .card-serv').forEach(function(c,i){c.classList.toggle('rec',r.indexOf(String(i+1))>-1)})}
+marca(['3','4']);
 </script>
 </body>
 </html>
